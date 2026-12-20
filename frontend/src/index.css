@@ -1003,3 +1003,41 @@ button, input, textarea {
 .lu-photo-modal-close:hover {
   background: #1e293b;
 }
+
+@media (max-width: 600px) {
+  .lu-navbar-inner {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .lu-brand-text {
+    font-size: 1rem;
+  }
+
+  .lu-nav-link {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  .lu-container {
+    padding: 14px 12px 0;
+  }
+
+  .lu-profile-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lu-profile-tabs {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .lu-toast-stack {
+    left: 12px;
+    right: 12px;
+    top: 12px;
+  }
+
+  .lu-toast {
+    width: 100%;
+  }
+}
